@@ -50,9 +50,12 @@ export const data = {
 		{
 			text: (
 				<p>
-					Outside of work, you can find me trying (and failing) to get into
-					YCombinator, or being the worlds least-competitive competitive
-					programmer :]
+					Right now, I&apos;m working on{" "}
+					<a href="https://linkdrop.bio">
+						<b>Linkdrop</b>
+					</a>{" "}
+					- a fast, branded page that puts everything your business offers in
+					one link.
 				</p>
 			),
 		},
